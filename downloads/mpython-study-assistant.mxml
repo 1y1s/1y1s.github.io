@@ -1,0 +1,975 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="=-Ha_3Uyk4d*%jQNLW.-">dangqianmoshi</variable>
+    <variable id="%vd|iz?qa4ZO/**;s7I5">yedengzhuangtai</variable>
+    <variable id="*Z`v$rgWzLMh6{@z1nGH">guangxianyuzhi</variable>
+    <variable id="B;6r31TOU!v8Ng+Tz83k">shengyinyuzhi</variable>
+    <variable id="v7rE(zN|?7.u+BBHH2FO">guangxianzhi</variable>
+    <variable id="LbM%.w,2[M[,!^;|j_qz">shengyinzhi</variable>
+    <variable id="%YINn#n1DeD`n%w8gYH:">guangxian_tiaochang</variable>
+    <variable id="OR!WI.gJ6?DTLJCk3*/q">shengyin_tiaochang</variable>
+  </variables>
+  <block type="mpython_main" id="qEpkRc~+QO$R[27ebu/$" x="78" y="-170">
+    <next>
+      <block type="mpython_display_fill" id="mIM;33OTcSWkyy2c!:!+">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="+#5=v:u=TO3Ky!-1oJOn">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="CEeg]Qb?qR];@?)Jg*xz">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id="lAR{ieZ,goevC8-HuIh%">
+                <field name="TEXT">智能书房助手</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar_5lines" id="?0+EiW1#!5yNWO6au::(">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="-}j^D%HKap.-+A$Z`0[V">
+                    <field name="mpython_4_lines">2</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="wg::SGTa,|Kj!THo_2Gr">
+                    <field name="TEXT">初始化中...</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_Show" id="kw_@WioFAf4d@^I]G-qr">
+                    <next>
+                      <block type="variables_set" id="y)l7RqP}Eg__[pF?5mo#">
+                        <field name="VAR" id="*Z`v$rgWzLMh6{@z1nGH">guangxianyuzhi</field>
+                        <value name="VALUE">
+                          <block type="math_number" id="-LmZ2}X~ftOk86qLV5BI">
+                            <field name="NUM">700</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set" id="Fw31ap01qe-OCNxpFW2k">
+                            <field name="VAR" id="B;6r31TOU!v8Ng+Tz83k">shengyinyuzhi</field>
+                            <value name="VALUE">
+                              <block type="math_number" id="3eGISDG/WvIAJUQ)M`mg">
+                                <field name="NUM">700</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="variables_set" id="hIFwQvZ/t?TC4A6dYm8t">
+                                <field name="VAR" id="v7rE(zN|?7.u+BBHH2FO">guangxianzhi</field>
+                                <value name="VALUE">
+                                  <block type="math_number" id="#,Fq``;RnI#oU6027:-V">
+                                    <field name="NUM">0</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="variables_set" id="fU_.7LwX[pt=AI,Xee3d">
+                                    <field name="VAR" id="LbM%.w,2[M[,!^;|j_qz">shengyinzhi</field>
+                                    <value name="VALUE">
+                                      <block type="math_number" id="oZ!LphHH+zq_+!r-!653">
+                                        <field name="NUM">0</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="variables_set" id="FoqpyK2w{!_kH*fUZD!F">
+                                        <field name="VAR" id="=-Ha_3Uyk4d*%jQNLW.-">dangqianmoshi</field>
+                                        <value name="VALUE">
+                                          <block type="math_number" id="WSlP`6i{Tpd{A+H8/se{">
+                                            <field name="NUM">1</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="variables_set" id="g9vwPR{1`01%l;/JaX|`">
+                                            <field name="VAR" id="%vd|iz?qa4ZO/**;s7I5">yedengzhuangtai</field>
+                                            <value name="VALUE">
+                                              <block type="math_number" id="|!zCBL.GjEw%NB:gK=l_">
+                                                <field name="NUM">0</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="mpython_off_rgb_list" id="2Cs*6N5k1[Q*i!$B62@)">
+                                                <value name="num">
+                                                  <shadow type="mpython_rgb_list" id="TG/}Es`%*dIrc;N~~ird">
+                                                    <field name="rgb_list">-1</field>
+                                                  </shadow>
+                                                </value>
+                                                <next>
+                                                  <block type="mpython_sleep_ms" id="Ygcsk}Za^KIDl/iyZm=2">
+                                                    <field name="ms_us">ms</field>
+                                                    <value name="duration">
+                                                      <shadow type="math_number" id="tL;Go42da-_s3_IMLF0v">
+                                                        <field name="NUM">500</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <next>
+                                                      <block type="mpython_display_fill" id="]|G1P]}rhfgr3$[~7ZC5">
+                                                        <field name="display_fill">fill(0)</field>
+                                                        <next>
+                                                          <block type="mpython_display_DispChar_5lines" id="P_n$7@r@.clX:d`*mP68">
+                                                            <field name="TEXTMODE">1</field>
+                                                            <field name="AUTORETURN">False</field>
+                                                            <value name="DispChar_5lines">
+                                                              <shadow type="mpython_4_lines" id="piBUhX=Vpg,AY3ND7S]5">
+                                                                <field name="mpython_4_lines">1</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <value name="message">
+                                                              <shadow type="text" id="-[b^m|J7/l;/YRH@m:Ed">
+                                                                <field name="TEXT">Hello, world!</field>
+                                                              </shadow>
+                                                              <block type="text" id="C_##.!qCMST#k:u%[}r=">
+                                                                <field name="TEXT">系统就绪！</field>
+                                                              </block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_display_DispChar_5lines" id="#-r:x-xtlk]JFe)0wjpS">
+                                                                <field name="TEXTMODE">1</field>
+                                                                <field name="AUTORETURN">False</field>
+                                                                <value name="DispChar_5lines">
+                                                                  <shadow type="mpython_4_lines" id="H-]6pJBL7~vne2}A#0`7">
+                                                                    <field name="mpython_4_lines">2</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <value name="message">
+                                                                  <shadow type="text">
+                                                                    <field name="TEXT">Hello, world!</field>
+                                                                  </shadow>
+                                                                  <block type="text" id="_X~^lfS:[;_gY{AZn_BL">
+                                                                    <field name="TEXT">A:模式   P:灯</field>
+                                                                  </block>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="mpython_display_DispChar_5lines" id="GafLNq9[IbzzE_v#V%1j">
+                                                                    <field name="TEXTMODE">1</field>
+                                                                    <field name="AUTORETURN">False</field>
+                                                                    <value name="DispChar_5lines">
+                                                                      <shadow type="mpython_4_lines" id="{O%Yl=jiQh~y@t~nUkA+">
+                                                                        <field name="mpython_4_lines">3</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <value name="message">
+                                                                      <shadow type="text">
+                                                                        <field name="TEXT">Hello, world!</field>
+                                                                      </shadow>
+                                                                      <block type="text" id="6U(!0`o0_RjRq;mqD:]?">
+                                                                        <field name="TEXT">5秒后自动选择</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <next>
+                                                                      <block type="mpython_display_Show" id="3VvWN09ZyBip_c~g76]/">
+                                                                        <next>
+                                                                          <block type="mpython_sleep_ms" id=";R]7*:]lZAKqgCzyy9pS">
+                                                                            <field name="ms_us">s</field>
+                                                                            <value name="duration">
+                                                                              <shadow type="math_number" id="{d{+7mmXsRCc-UyWC$^V">
+                                                                                <field name="NUM">5</field>
+                                                                              </shadow>
+                                                                            </value>
+                                                                            <next>
+                                                                              <block type="controls_repeat_forever" id="A8g!3!BM{;s9{*#)vgSS">
+                                                                                <statement name="DO">
+                                                                                  <block type="variables_set" id="2(0q7C]DTo!_NW}XKa4I">
+                                                                                    <field name="VAR" id="v7rE(zN|?7.u+BBHH2FO">guangxianzhi</field>
+                                                                                    <value name="VALUE">
+                                                                                      <block type="mpython_read_analog" id="lS(c%(x9`9}3#S,FD-@`">
+                                                                                        <value name="allPin">
+                                                                                          <shadow type="read_analog_pin" id="lx}i}{DhCW;0=_7BGxke">
+                                                                                            <field name="read_analog_pin">0</field>
+                                                                                          </shadow>
+                                                                                        </value>
+                                                                                      </block>
+                                                                                    </value>
+                                                                                    <next>
+                                                                                      <block type="variables_set" id="jcrCAWR`PO(nVPq+o8|w">
+                                                                                        <field name="VAR" id="LbM%.w,2[M[,!^;|j_qz">shengyinzhi</field>
+                                                                                        <value name="VALUE">
+                                                                                          <block type="mpython_read_analog" id="T-Wu=-o_2O)fkS!|O{#U">
+                                                                                            <value name="allPin">
+                                                                                              <shadow type="read_analog_pin" id="sWHWAYKLW`TRev:}SJ20">
+                                                                                                <field name="read_analog_pin">1</field>
+                                                                                              </shadow>
+                                                                                            </value>
+                                                                                          </block>
+                                                                                        </value>
+                                                                                        <next>
+                                                                                          <block type="mpython_display_fill" id="G%+v^)YT+-(u[3Hluv04">
+                                                                                            <field name="display_fill">fill(0)</field>
+                                                                                            <next>
+                                                                                              <block type="mpython_display_DispChar_5lines" id="58*{j97}2p@p90_!:?Ex">
+                                                                                                <field name="TEXTMODE">1</field>
+                                                                                                <field name="AUTORETURN">False</field>
+                                                                                                <value name="DispChar_5lines">
+                                                                                                  <shadow type="mpython_4_lines" id="]ASnz9HV@6~V{P2bnNW$">
+                                                                                                    <field name="mpython_4_lines">1</field>
+                                                                                                  </shadow>
+                                                                                                </value>
+                                                                                                <value name="message">
+                                                                                                  <shadow type="text" id="SPOl!)]^z#27[wHi_8Kj">
+                                                                                                    <field name="TEXT">Hello, world!</field>
+                                                                                                  </shadow>
+                                                                                                  <block type="text_append_text" id="!M*%,21kL?0BrKd[RN+s">
+                                                                                                    <value name="text_abc">
+                                                                                                      <shadow type="text" id="KMg$.[:xLxvX`[!P2HwM">
+                                                                                                        <field name="TEXT">光线：</field>
+                                                                                                      </shadow>
+                                                                                                    </value>
+                                                                                                    <value name="append_text">
+                                                                                                      <shadow type="text" id=";jF_huY:tc/BZv8fg/B7">
+                                                                                                        <field name="TEXT">def</field>
+                                                                                                      </shadow>
+                                                                                                      <block type="variables_get" id="61?iS^e::olTA?aXyNrr">
+                                                                                                        <field name="VAR" id="v7rE(zN|?7.u+BBHH2FO">guangxianzhi</field>
+                                                                                                      </block>
+                                                                                                    </value>
+                                                                                                  </block>
+                                                                                                </value>
+                                                                                                <next>
+                                                                                                  <block type="mpython_display_DispChar_5lines" id="l0L!$hR$F-h^yDTn?:2n">
+                                                                                                    <field name="TEXTMODE">1</field>
+                                                                                                    <field name="AUTORETURN">False</field>
+                                                                                                    <value name="DispChar_5lines">
+                                                                                                      <shadow type="mpython_4_lines" id="7u#ADpR|[d5:iJM@OiU*">
+                                                                                                        <field name="mpython_4_lines">2</field>
+                                                                                                      </shadow>
+                                                                                                    </value>
+                                                                                                    <value name="message">
+                                                                                                      <shadow type="text" id="%X/;RcqPj}JRv)?#vvgj">
+                                                                                                        <field name="TEXT">Hello, world!</field>
+                                                                                                      </shadow>
+                                                                                                      <block type="text_append_text" id="(hRz]DWE*|BT}_RZ_n8N">
+                                                                                                        <value name="text_abc">
+                                                                                                          <shadow type="text" id="k$JTt@]D(].}RvFXI8_G">
+                                                                                                            <field name="TEXT">声音：</field>
+                                                                                                          </shadow>
+                                                                                                        </value>
+                                                                                                        <value name="append_text">
+                                                                                                          <shadow type="text">
+                                                                                                            <field name="TEXT">def</field>
+                                                                                                          </shadow>
+                                                                                                          <block type="variables_get" id="B:]bOy]5Wn{vYm@Q%e,P">
+                                                                                                            <field name="VAR" id="LbM%.w,2[M[,!^;|j_qz">shengyinzhi</field>
+                                                                                                          </block>
+                                                                                                        </value>
+                                                                                                      </block>
+                                                                                                    </value>
+                                                                                                    <next>
+                                                                                                      <block type="mpython_display_Show" id="d$w`],pr*o,?wDJs.Mze">
+                                                                                                        <next>
+                                                                                                          <block type="controls_if" id="T`}=,_sRjG`%aeY2v91A">
+                                                                                                            <mutation else="1"></mutation>
+                                                                                                            <value name="IF0">
+                                                                                                              <block type="logic_compare" id="y_;hMkm,_(Y3w^BnS%Xb">
+                                                                                                                <field name="OP">EQ</field>
+                                                                                                                <value name="A">
+                                                                                                                  <block type="variables_get" id="FWWjXV2EqHJ[mF{oDhU]">
+                                                                                                                    <field name="VAR" id="=-Ha_3Uyk4d*%jQNLW.-">dangqianmoshi</field>
+                                                                                                                  </block>
+                                                                                                                </value>
+                                                                                                                <value name="B">
+                                                                                                                  <block type="math_number" id="~,Of}Aq^Z3;]hy(lY|C;">
+                                                                                                                    <field name="NUM">1</field>
+                                                                                                                  </block>
+                                                                                                                </value>
+                                                                                                              </block>
+                                                                                                            </value>
+                                                                                                            <statement name="DO0">
+                                                                                                              <block type="mpython_display_DispChar" id="3bqjE!CGh~VU%K{=kNvK">
+                                                                                                                <field name="TEXTMODE">1</field>
+                                                                                                                <field name="AUTORETURN">False</field>
+                                                                                                                <value name="x">
+                                                                                                                  <shadow type="math_number" id="7s+HD6(6!Xq?j`+N3J^~">
+                                                                                                                    <field name="NUM">64</field>
+                                                                                                                  </shadow>
+                                                                                                                </value>
+                                                                                                                <value name="y">
+                                                                                                                  <shadow type="math_number" id="1=LhFCd-/`$U.b+9QG+N">
+                                                                                                                    <field name="NUM">16</field>
+                                                                                                                  </shadow>
+                                                                                                                </value>
+                                                                                                                <value name="message">
+                                                                                                                  <shadow type="text" id=";LF/a=tjr:iONGp9)/n0">
+                                                                                                                    <field name="TEXT">模式:自动</field>
+                                                                                                                  </shadow>
+                                                                                                                </value>
+                                                                                                                <next>
+                                                                                                                  <block type="controls_if" id="^SyI($-73J3*}igJVo4D">
+                                                                                                                    <mutation else="1"></mutation>
+                                                                                                                    <value name="IF0">
+                                                                                                                      <block type="logic_compare" id="x__x@MJS2ITWj_@4`S%j">
+                                                                                                                        <field name="OP">LT</field>
+                                                                                                                        <value name="A">
+                                                                                                                          <block type="variables_get" id="(KxV%7/vp+fuV(4x=C0Q">
+                                                                                                                            <field name="VAR" id="v7rE(zN|?7.u+BBHH2FO">guangxianzhi</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                        <value name="B">
+                                                                                                                          <block type="variables_get" id="pD#XXHZU?N|py!wW(R+7">
+                                                                                                                            <field name="VAR" id="*Z`v$rgWzLMh6{@z1nGH">guangxianyuzhi</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                      </block>
+                                                                                                                    </value>
+                                                                                                                    <statement name="DO0">
+                                                                                                                      <block type="variables_set" id="xeXHCFnW3_ynUt%1M^e6">
+                                                                                                                        <field name="VAR" id="%vd|iz?qa4ZO/**;s7I5">yedengzhuangtai</field>
+                                                                                                                        <value name="VALUE">
+                                                                                                                          <block type="math_number" id="Y9?8ls^Vec`BRAjf6[_p">
+                                                                                                                            <field name="NUM">1</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                        <next>
+                                                                                                                          <block type="mpython_set_rgb_list_color" id="f@|Qn4gZl4h[X,#:qs_%">
+                                                                                                                            <field name="COLOUR">#ffcc33</field>
+                                                                                                                            <value name="num">
+                                                                                                                              <shadow type="mpython_rgb_list" id="_OvuC-EB~W2qaL7m)*T1">
+                                                                                                                                <field name="rgb_list">-1</field>
+                                                                                                                              </shadow>
+                                                                                                                            </value>
+                                                                                                                          </block>
+                                                                                                                        </next>
+                                                                                                                      </block>
+                                                                                                                    </statement>
+                                                                                                                    <statement name="ELSE">
+                                                                                                                      <block type="variables_set" id="K-61i#2mAl-cJ=%wp.DI">
+                                                                                                                        <field name="VAR" id="%vd|iz?qa4ZO/**;s7I5">yedengzhuangtai</field>
+                                                                                                                        <value name="VALUE">
+                                                                                                                          <block type="math_number" id="L!:pj$jm:jC:B,/11p,?">
+                                                                                                                            <field name="NUM">0</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                        <next>
+                                                                                                                          <block type="mpython_off_rgb_list" id="}+75sr9$77LwdG-Jp(?r">
+                                                                                                                            <value name="num">
+                                                                                                                              <shadow type="mpython_rgb_list" id="Iv5(qF{lM}L~yVp4ogxk">
+                                                                                                                                <field name="rgb_list">-1</field>
+                                                                                                                              </shadow>
+                                                                                                                            </value>
+                                                                                                                          </block>
+                                                                                                                        </next>
+                                                                                                                      </block>
+                                                                                                                    </statement>
+                                                                                                                    <next>
+                                                                                                                      <block type="controls_if" id="2};HIMK(7@6g9d02xsnq">
+                                                                                                                        <value name="IF0">
+                                                                                                                          <block type="logic_compare" id="xq;yDA(zW.!g[28{pQ{$">
+                                                                                                                            <field name="OP">GT</field>
+                                                                                                                            <value name="A">
+                                                                                                                              <block type="variables_get" id="tG|R~##(O3,r`?k(:c0N">
+                                                                                                                                <field name="VAR" id="LbM%.w,2[M[,!^;|j_qz">shengyinzhi</field>
+                                                                                                                              </block>
+                                                                                                                            </value>
+                                                                                                                            <value name="B">
+                                                                                                                              <block type="variables_get" id="|p30Jyg@-9|K%wXn3ral">
+                                                                                                                                <field name="VAR" id="B;6r31TOU!v8Ng+Tz83k">shengyinyuzhi</field>
+                                                                                                                              </block>
+                                                                                                                            </value>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                        <statement name="DO0">
+                                                                                                                          <block type="mpython_display_DispChar_5lines" id="{lu|nZL.YKK`zoq9NPZ%">
+                                                                                                                            <field name="TEXTMODE">1</field>
+                                                                                                                            <field name="AUTORETURN">False</field>
+                                                                                                                            <value name="DispChar_5lines">
+                                                                                                                              <shadow type="mpython_4_lines" id="Wq6}(Z))S?!sCUImg9w4">
+                                                                                                                                <field name="mpython_4_lines">4</field>
+                                                                                                                              </shadow>
+                                                                                                                            </value>
+                                                                                                                            <value name="message">
+                                                                                                                              <shadow type="text" id="3%f6k@Uo0j:zGfSdS!2r">
+                                                                                                                                <field name="TEXT">Hello, world!</field>
+                                                                                                                              </shadow>
+                                                                                                                              <block type="text" id="Y25vK!Pxu6B$,!G%c7yJ">
+                                                                                                                                <field name="TEXT">请保持安静！</field>
+                                                                                                                              </block>
+                                                                                                                            </value>
+                                                                                                                            <next>
+                                                                                                                              <block type="mpython_music_tone_tempo" id="F|Y9C3I7/W#8BLq^spev">
+                                                                                                                                <value name="musical_note">
+                                                                                                                                  <shadow type="mpython_music_musical_note" id="O$eVx!ghMuhD955M{M3I">
+                                                                                                                                    <field name="musical_note">B5</field>
+                                                                                                                                    <field name="music_tick">1</field>
+                                                                                                                                  </shadow>
+                                                                                                                                </value>
+                                                                                                                                <value name="pin">
+                                                                                                                                  <shadow type="mpython_music_pin_p6" id="sRaxE1n0uGKh6/my%~KG">
+                                                                                                                                    <field name="music_pin">6</field>
+                                                                                                                                  </shadow>
+                                                                                                                                </value>
+                                                                                                                                <next>
+                                                                                                                                  <block type="mpython_sleep_ms" id="ifXc0,BxYiG%m:BqyL[M">
+                                                                                                                                    <field name="ms_us">s</field>
+                                                                                                                                    <value name="duration">
+                                                                                                                                      <shadow type="math_number" id="DbyLEHLI1k/U.:|+:`Ik">
+                                                                                                                                        <field name="NUM">1</field>
+                                                                                                                                      </shadow>
+                                                                                                                                    </value>
+                                                                                                                                  </block>
+                                                                                                                                </next>
+                                                                                                                              </block>
+                                                                                                                            </next>
+                                                                                                                          </block>
+                                                                                                                        </statement>
+                                                                                                                      </block>
+                                                                                                                    </next>
+                                                                                                                  </block>
+                                                                                                                </next>
+                                                                                                              </block>
+                                                                                                            </statement>
+                                                                                                            <statement name="ELSE">
+                                                                                                              <block type="mpython_display_DispChar" id="*Tj|?4M,y*)*zW*-xSq@">
+                                                                                                                <field name="TEXTMODE">1</field>
+                                                                                                                <field name="AUTORETURN">False</field>
+                                                                                                                <value name="x">
+                                                                                                                  <shadow type="math_number" id="J).}?niZ]TT%*K8+)E$O">
+                                                                                                                    <field name="NUM">64</field>
+                                                                                                                  </shadow>
+                                                                                                                </value>
+                                                                                                                <value name="y">
+                                                                                                                  <shadow type="math_number" id="EL//Ws?B?Ob7VE10aN,^">
+                                                                                                                    <field name="NUM">16</field>
+                                                                                                                  </shadow>
+                                                                                                                </value>
+                                                                                                                <value name="message">
+                                                                                                                  <shadow type="text" id="TyRr!twM{$;,SFH2@7#^">
+                                                                                                                    <field name="TEXT">模式:手动</field>
+                                                                                                                  </shadow>
+                                                                                                                </value>
+                                                                                                              </block>
+                                                                                                            </statement>
+                                                                                                            <next>
+                                                                                                              <block type="controls_if" id="_@NHJqI0`m3RuBb8RYNa">
+                                                                                                                <mutation else="1"></mutation>
+                                                                                                                <value name="IF0">
+                                                                                                                  <block type="logic_compare" id="{DgJ~wS,q5Vq])?fo6kX">
+                                                                                                                    <field name="OP">LT</field>
+                                                                                                                    <value name="A">
+                                                                                                                      <block type="variables_get" id="tS(/cg%o!dRBmzs0k6-k">
+                                                                                                                        <field name="VAR" id="v7rE(zN|?7.u+BBHH2FO">guangxianzhi</field>
+                                                                                                                      </block>
+                                                                                                                    </value>
+                                                                                                                    <value name="B">
+                                                                                                                      <block type="math_number" id="dG8)g`Z1xY[y[.FhSMLC">
+                                                                                                                        <field name="NUM">300</field>
+                                                                                                                      </block>
+                                                                                                                    </value>
+                                                                                                                  </block>
+                                                                                                                </value>
+                                                                                                                <statement name="DO0">
+                                                                                                                  <block type="mpython_display_DispChar_5lines" id="2#A`m|Ku75}V%0)cuO`*">
+                                                                                                                    <field name="TEXTMODE">1</field>
+                                                                                                                    <field name="AUTORETURN">False</field>
+                                                                                                                    <value name="DispChar_5lines">
+                                                                                                                      <shadow type="mpython_4_lines" id="(M89k9v`@vd,lhZv24Ye">
+                                                                                                                        <field name="mpython_4_lines">4</field>
+                                                                                                                      </shadow>
+                                                                                                                    </value>
+                                                                                                                    <value name="message">
+                                                                                                                      <shadow type="text">
+                                                                                                                        <field name="TEXT">Hello, world!</field>
+                                                                                                                      </shadow>
+                                                                                                                      <block type="text" id="{r_`NY{FOk.cUxlK^W-k">
+                                                                                                                        <field name="TEXT">光线暗，已开灯</field>
+                                                                                                                      </block>
+                                                                                                                    </value>
+                                                                                                                    <next>
+                                                                                                                      <block type="variables_set" id="N`fwJ(b3n@y)P1y^I@f(">
+                                                                                                                        <field name="VAR" id="%vd|iz?qa4ZO/**;s7I5">yedengzhuangtai</field>
+                                                                                                                        <value name="VALUE">
+                                                                                                                          <block type="math_number" id="D0J]RtHOs~1p6.Y(wuD~">
+                                                                                                                            <field name="NUM">1</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                      </block>
+                                                                                                                    </next>
+                                                                                                                  </block>
+                                                                                                                </statement>
+                                                                                                                <statement name="ELSE">
+                                                                                                                  <block type="controls_if" id="ia*_B4`HUIg@|/?w}q+8">
+                                                                                                                    <mutation else="1"></mutation>
+                                                                                                                    <value name="IF0">
+                                                                                                                      <block type="logic_compare" id="UBuW+R]#u7Ho6/XjTVSd">
+                                                                                                                        <field name="OP">GT</field>
+                                                                                                                        <value name="A">
+                                                                                                                          <block type="variables_get" id="epz$44M3IGpQ/]9/gE7J">
+                                                                                                                            <field name="VAR" id="v7rE(zN|?7.u+BBHH2FO">guangxianzhi</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                        <value name="B">
+                                                                                                                          <block type="math_number" id="y*DK,pYEy([{D7Ean]FW">
+                                                                                                                            <field name="NUM">700</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                      </block>
+                                                                                                                    </value>
+                                                                                                                    <statement name="DO0">
+                                                                                                                      <block type="mpython_display_DispChar_5lines" id="0~$;_j`O+!R[p`/h~]v5">
+                                                                                                                        <field name="TEXTMODE">1</field>
+                                                                                                                        <field name="AUTORETURN">False</field>
+                                                                                                                        <value name="DispChar_5lines">
+                                                                                                                          <shadow type="mpython_4_lines" id="DouDIXz/D(pbj+!+rJXJ">
+                                                                                                                            <field name="mpython_4_lines">4</field>
+                                                                                                                          </shadow>
+                                                                                                                        </value>
+                                                                                                                        <value name="message">
+                                                                                                                          <shadow type="text">
+                                                                                                                            <field name="TEXT">Hello, world!</field>
+                                                                                                                          </shadow>
+                                                                                                                          <block type="text" id="5P/?lu+c:4s+jGd-JooU">
+                                                                                                                            <field name="TEXT">光线太强</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                      </block>
+                                                                                                                    </statement>
+                                                                                                                    <statement name="ELSE">
+                                                                                                                      <block type="mpython_display_DispChar_5lines" id="AzD.O+df*6!CIV}w7(9(">
+                                                                                                                        <field name="TEXTMODE">1</field>
+                                                                                                                        <field name="AUTORETURN">False</field>
+                                                                                                                        <value name="DispChar_5lines">
+                                                                                                                          <shadow type="mpython_4_lines" id="4KeZL3}{YItH58?b#SHa">
+                                                                                                                            <field name="mpython_4_lines">4</field>
+                                                                                                                          </shadow>
+                                                                                                                        </value>
+                                                                                                                        <value name="message">
+                                                                                                                          <shadow type="text" id="o?Z=3?S-5N8Qlb*5.3+5">
+                                                                                                                            <field name="TEXT">Hello, world!</field>
+                                                                                                                          </shadow>
+                                                                                                                          <block type="text" id="ut;O^#mPdZz_T0ZXB}Qs">
+                                                                                                                            <field name="TEXT">光线适宜</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                      </block>
+                                                                                                                    </statement>
+                                                                                                                  </block>
+                                                                                                                </statement>
+                                                                                                                <next>
+                                                                                                                  <block type="controls_if" id="`KD-K`Ktlh;sjqd3}q+H">
+                                                                                                                    <mutation else="1"></mutation>
+                                                                                                                    <value name="IF0">
+                                                                                                                      <block type="logic_compare" id="d_BOv^fIKif#^L|==}}i">
+                                                                                                                        <field name="OP">EQ</field>
+                                                                                                                        <value name="A">
+                                                                                                                          <block type="variables_get" id="lI4!j#%J(DtKYc5iElV?">
+                                                                                                                            <field name="VAR" id="%vd|iz?qa4ZO/**;s7I5">yedengzhuangtai</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                        <value name="B">
+                                                                                                                          <block type="math_number" id="Z@$3w4lJp?%.UrM4RB[1">
+                                                                                                                            <field name="NUM">1</field>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                      </block>
+                                                                                                                    </value>
+                                                                                                                    <statement name="DO0">
+                                                                                                                      <block type="mpython_display_DispChar" id="dvLoZ@_w=O~U~?Rb*Vr1">
+                                                                                                                        <field name="TEXTMODE">1</field>
+                                                                                                                        <field name="AUTORETURN">False</field>
+                                                                                                                        <value name="x">
+                                                                                                                          <shadow type="math_number" id="DmfUfHrnp|?MogP(^0@N">
+                                                                                                                            <field name="NUM">64</field>
+                                                                                                                          </shadow>
+                                                                                                                        </value>
+                                                                                                                        <value name="y">
+                                                                                                                          <shadow type="math_number" id="6X5?)OVi.{6iu4:b~TOd">
+                                                                                                                            <field name="NUM">0</field>
+                                                                                                                          </shadow>
+                                                                                                                        </value>
+                                                                                                                        <value name="message">
+                                                                                                                          <shadow type="text" id="iHTT]]7/;@3u{/w.bUC+">
+                                                                                                                            <field name="TEXT">夜灯:开</field>
+                                                                                                                          </shadow>
+                                                                                                                        </value>
+                                                                                                                      </block>
+                                                                                                                    </statement>
+                                                                                                                    <statement name="ELSE">
+                                                                                                                      <block type="mpython_display_DispChar" id="GG(5#z,SwFv#$^94/5WX">
+                                                                                                                        <field name="TEXTMODE">1</field>
+                                                                                                                        <field name="AUTORETURN">False</field>
+                                                                                                                        <value name="x">
+                                                                                                                          <shadow type="math_number" id="0rp@u=bnr(1vks2ERvtW">
+                                                                                                                            <field name="NUM">64</field>
+                                                                                                                          </shadow>
+                                                                                                                        </value>
+                                                                                                                        <value name="y">
+                                                                                                                          <shadow type="math_number" id="a9[rPVH5Dy5t6[G]69-u">
+                                                                                                                            <field name="NUM">0</field>
+                                                                                                                          </shadow>
+                                                                                                                        </value>
+                                                                                                                        <value name="message">
+                                                                                                                          <shadow type="text" id="H!jEV6hs4M8$H7p4l9kF">
+                                                                                                                            <field name="TEXT">夜灯:关</field>
+                                                                                                                          </shadow>
+                                                                                                                        </value>
+                                                                                                                      </block>
+                                                                                                                    </statement>
+                                                                                                                    <next>
+                                                                                                                      <block type="variables_set" id="5ZAaCvAn393QnTybCc0.">
+                                                                                                                        <field name="VAR" id="%YINn#n1DeD`n%w8gYH:">guangxian_tiaochang</field>
+                                                                                                                        <value name="VALUE">
+                                                                                                                          <block type="math_arithmetic" id="NI%P|2;m$h8nkl~UhtAL">
+                                                                                                                            <field name="OP">DIVIDE</field>
+                                                                                                                            <value name="A">
+                                                                                                                              <shadow type="math_number" id="+6pzwZ8Y2tH}Cc8Y{ie}">
+                                                                                                                                <field name="NUM">1</field>
+                                                                                                                              </shadow>
+                                                                                                                              <block type="math_arithmetic" id="TI{A]Ha1FS6Rk7]@ygW{">
+                                                                                                                                <field name="OP">MULTIPLY</field>
+                                                                                                                                <value name="A">
+                                                                                                                                  <shadow type="math_number" id="}TlOl;c59DT=S/C5E9zM">
+                                                                                                                                    <field name="NUM">1</field>
+                                                                                                                                  </shadow>
+                                                                                                                                  <block type="variables_get" id="1JoKt/0;(kMGol]Z@vsd">
+                                                                                                                                    <field name="VAR" id="v7rE(zN|?7.u+BBHH2FO">guangxianzhi</field>
+                                                                                                                                  </block>
+                                                                                                                                </value>
+                                                                                                                                <value name="B">
+                                                                                                                                  <shadow type="math_number" id="wHX|h(n+%)@HJzL^/RFy">
+                                                                                                                                    <field name="NUM">64</field>
+                                                                                                                                  </shadow>
+                                                                                                                                </value>
+                                                                                                                              </block>
+                                                                                                                            </value>
+                                                                                                                            <value name="B">
+                                                                                                                              <shadow type="math_number" id="/kcOrLf$4Wuh*+|:m]Zx">
+                                                                                                                                <field name="NUM">1023</field>
+                                                                                                                              </shadow>
+                                                                                                                            </value>
+                                                                                                                          </block>
+                                                                                                                        </value>
+                                                                                                                        <next>
+                                                                                                                          <block type="variables_set" id="8CuOnNHGwjIO7yrKQ+vb">
+                                                                                                                            <field name="VAR" id="OR!WI.gJ6?DTLJCk3*/q">shengyin_tiaochang</field>
+                                                                                                                            <value name="VALUE">
+                                                                                                                              <block type="math_arithmetic" id="#u8EOIrGBn*_)%tN-w,I">
+                                                                                                                                <field name="OP">DIVIDE</field>
+                                                                                                                                <value name="A">
+                                                                                                                                  <shadow type="math_number" id="N-Oz+}6$|y9QsRs}i284">
+                                                                                                                                    <field name="NUM">1</field>
+                                                                                                                                  </shadow>
+                                                                                                                                  <block type="math_arithmetic" id="syuGw5bkQKQcs@g#:4h,">
+                                                                                                                                    <field name="OP">MULTIPLY</field>
+                                                                                                                                    <value name="A">
+                                                                                                                                      <shadow type="math_number" id="Co[1]p$7PpMGZh^:e55l">
+                                                                                                                                        <field name="NUM">1</field>
+                                                                                                                                      </shadow>
+                                                                                                                                      <block type="variables_get" id="4f;EHVH?W$zQ+a:1N:LL">
+                                                                                                                                        <field name="VAR" id="LbM%.w,2[M[,!^;|j_qz">shengyinzhi</field>
+                                                                                                                                      </block>
+                                                                                                                                    </value>
+                                                                                                                                    <value name="B">
+                                                                                                                                      <shadow type="math_number" id="7jEBaY~+3zfFfLHukFni">
+                                                                                                                                        <field name="NUM">64</field>
+                                                                                                                                      </shadow>
+                                                                                                                                    </value>
+                                                                                                                                  </block>
+                                                                                                                                </value>
+                                                                                                                                <value name="B">
+                                                                                                                                  <shadow type="math_number" id="GH_FnF8`SR,xkxx1y$O:">
+                                                                                                                                    <field name="NUM">1023</field>
+                                                                                                                                  </shadow>
+                                                                                                                                </value>
+                                                                                                                              </block>
+                                                                                                                            </value>
+                                                                                                                            <next>
+                                                                                                                              <block type="mpython_display_shape_rect" id="%C?.w7;==C=SsRgcJ(lv">
+                                                                                                                                <field name="state">1</field>
+                                                                                                                                <field name="shape">fill_rect</field>
+                                                                                                                                <value name="x">
+                                                                                                                                  <shadow type="math_number" id="b{}(eJ/}lzF=$?WZV.aI">
+                                                                                                                                    <field name="NUM">0</field>
+                                                                                                                                  </shadow>
+                                                                                                                                </value>
+                                                                                                                                <value name="y">
+                                                                                                                                  <shadow type="math_number" id=";z{[%N:F+Q`cQ.mk:Kc~">
+                                                                                                                                    <field name="NUM">36</field>
+                                                                                                                                  </shadow>
+                                                                                                                                </value>
+                                                                                                                                <value name="w">
+                                                                                                                                  <shadow type="math_number" id="1%HmZxNr.4Ba.jdd05Fa">
+                                                                                                                                    <field name="NUM">20</field>
+                                                                                                                                  </shadow>
+                                                                                                                                  <block type="variables_get" id="?-KA@kyDzH{2`qe*e*j9">
+                                                                                                                                    <field name="VAR" id="v7rE(zN|?7.u+BBHH2FO">guangxianzhi</field>
+                                                                                                                                  </block>
+                                                                                                                                </value>
+                                                                                                                                <value name="h">
+                                                                                                                                  <shadow type="math_number" id="=:)Q_J5Ja6mH3:4Ux}rw">
+                                                                                                                                    <field name="NUM">4</field>
+                                                                                                                                  </shadow>
+                                                                                                                                </value>
+                                                                                                                                <next>
+                                                                                                                                  <block type="mpython_display_shape_rect" id="w9E#.R)/)UH:=#^##F;[">
+                                                                                                                                    <field name="state">1</field>
+                                                                                                                                    <field name="shape">fill_rect</field>
+                                                                                                                                    <value name="x">
+                                                                                                                                      <shadow type="math_number" id="C*8O#{5up4%|yOGu3C3A">
+                                                                                                                                        <field name="NUM">0</field>
+                                                                                                                                      </shadow>
+                                                                                                                                    </value>
+                                                                                                                                    <value name="y">
+                                                                                                                                      <shadow type="math_number" id="BD).YC_0i!qug*-yRK?h">
+                                                                                                                                        <field name="NUM">42</field>
+                                                                                                                                      </shadow>
+                                                                                                                                    </value>
+                                                                                                                                    <value name="w">
+                                                                                                                                      <shadow type="math_number" id="=EnquWA3}meIW0Gd^*e{">
+                                                                                                                                        <field name="NUM">20</field>
+                                                                                                                                      </shadow>
+                                                                                                                                      <block type="variables_get" id="|C[M@9/s{^.b~27:s0;A">
+                                                                                                                                        <field name="VAR" id="LbM%.w,2[M[,!^;|j_qz">shengyinzhi</field>
+                                                                                                                                      </block>
+                                                                                                                                    </value>
+                                                                                                                                    <value name="h">
+                                                                                                                                      <shadow type="math_number" id="7r`ZK0obc4sl@!?M7;{!">
+                                                                                                                                        <field name="NUM">4</field>
+                                                                                                                                      </shadow>
+                                                                                                                                    </value>
+                                                                                                                                    <next>
+                                                                                                                                      <block type="mpython_display_Show" id="9PBG5DJXB1}PXBMnl^_w">
+                                                                                                                                        <next>
+                                                                                                                                          <block type="mpython_sleep_ms" id="2[Mtk82GFoplA[?)_CfM">
+                                                                                                                                            <field name="ms_us">s</field>
+                                                                                                                                            <value name="duration">
+                                                                                                                                              <shadow type="math_number" id="hU!X-HT(/jhCVm_(#M{4">
+                                                                                                                                                <field name="NUM">3</field>
+                                                                                                                                              </shadow>
+                                                                                                                                            </value>
+                                                                                                                                          </block>
+                                                                                                                                        </next>
+                                                                                                                                      </block>
+                                                                                                                                    </next>
+                                                                                                                                  </block>
+                                                                                                                                </next>
+                                                                                                                              </block>
+                                                                                                                            </next>
+                                                                                                                          </block>
+                                                                                                                        </next>
+                                                                                                                      </block>
+                                                                                                                    </next>
+                                                                                                                  </block>
+                                                                                                                </next>
+                                                                                                              </block>
+                                                                                                            </next>
+                                                                                                          </block>
+                                                                                                        </next>
+                                                                                                      </block>
+                                                                                                    </next>
+                                                                                                  </block>
+                                                                                                </next>
+                                                                                              </block>
+                                                                                            </next>
+                                                                                          </block>
+                                                                                        </next>
+                                                                                      </block>
+                                                                                    </next>
+                                                                                  </block>
+                                                                                </statement>
+                                                                              </block>
+                                                                            </next>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="|)N^BPYx0bCb;ak%13s9" x="813" y="-162">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="controls_if" id="_T2m#[dzh5TbT{~TSm,6">
+        <mutation else="1"></mutation>
+        <value name="IF0">
+          <block type="logic_compare" id="JQN1upnw4!w^m~iA)5$)">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="variables_get" id="g0|%w0HJ]$VQ@:d`cmz$">
+                <field name="VAR" id="=-Ha_3Uyk4d*%jQNLW.-">dangqianmoshi</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="math_number" id="kx}9Aj_OY2d/n7tEqX/@">
+                <field name="NUM">1</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="variables_set" id="T5=8)n3EfmUNKO9|E`rf">
+            <field name="VAR" id="=-Ha_3Uyk4d*%jQNLW.-">dangqianmoshi</field>
+            <value name="VALUE">
+              <block type="math_number" id="Dof/Ej_+tR.xxC]bm-7;">
+                <field name="NUM">0</field>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_music_tone_tempo" id="TL^!ME%}e]w=2mM{u92j">
+                <value name="musical_note">
+                  <shadow type="mpython_music_musical_note" id="+26aRB:ffw/no@N/bZ^%">
+                    <field name="musical_note">C3</field>
+                    <field name="music_tick">1</field>
+                  </shadow>
+                </value>
+                <value name="pin">
+                  <shadow type="mpython_music_pin_p6" id="B(vCSO2gWoPkJP?htyjz">
+                    <field name="music_pin">6</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <statement name="ELSE">
+          <block type="variables_set" id="Mt,|uqoF:Wa%w6*Nelv7">
+            <field name="VAR" id="=-Ha_3Uyk4d*%jQNLW.-">dangqianmoshi</field>
+            <value name="VALUE">
+              <block type="math_number" id="A8[9$%oF8[(bB4M)bLGO">
+                <field name="NUM">1</field>
+              </block>
+            </value>
+            <next>
+              <block type="mpython_music_tone_tempo" id="-Zr:[n1fBLVM@1CT$rgC">
+                <value name="musical_note">
+                  <shadow type="mpython_music_musical_note" id="LbbdYZS1Hm*Vbp:*!#Qb">
+                    <field name="musical_note">D3</field>
+                    <field name="music_tick">1</field>
+                  </shadow>
+                </value>
+                <value name="pin">
+                  <shadow type="mpython_music_pin_p6" id="[_Nk5OhjqjMnL%L:Zmz9">
+                    <field name="music_pin">6</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <next>
+          <block type="mpython_sleep_ms" id="crip`/SlEnRB895$]IZF">
+            <field name="ms_us">ms</field>
+            <value name="duration">
+              <shadow type="math_number" id="U:+#ulZMg1A9zN17waux">
+                <field name="NUM">800</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="4OTXE]fN*3-fXc7i9#sp" x="813" y="187">
+    <field name="BUTTON">p</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="mpython_music_tone_tempo" id="*h7sXsR;e@LBAA::%jM!">
+        <value name="musical_note">
+          <shadow type="mpython_music_musical_note" id="bkqC=(N]g7uDfM[8X1)t">
+            <field name="musical_note">E3</field>
+            <field name="music_tick">1</field>
+          </shadow>
+        </value>
+        <value name="pin">
+          <shadow type="mpython_music_pin_p6" id="W_hL+pofnyI$2p.d2J)E">
+            <field name="music_pin">6</field>
+          </shadow>
+        </value>
+        <next>
+          <block type="controls_if" id="=6G%MoY+[J?2Gkrr{x5`">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="logic_compare" id="fzPLaJ2*j]vbHu!7V)x1">
+                <field name="OP">EQ</field>
+                <value name="A">
+                  <block type="variables_get" id="}E)Gcu8BoDy,3PcTMVHL">
+                    <field name="VAR" id="%vd|iz?qa4ZO/**;s7I5">yedengzhuangtai</field>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="math_number" id="DOBJd/`kMfMP8L)~:0+C">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="variables_set" id="pKo`H8!-7a_CekU4KwLg">
+                <field name="VAR" id="%vd|iz?qa4ZO/**;s7I5">yedengzhuangtai</field>
+                <value name="VALUE">
+                  <block type="math_number" id="WbCU.?mT)r_G;C~S~P-j">
+                    <field name="NUM">1</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_set_rgb_list_color" id="^Ec!}Z}##6fZxp,HX~sr">
+                    <field name="COLOUR">#c0c0c0</field>
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="CkAa0(ABw._f2R1`TFYK">
+                        <field name="rgb_list">-1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="variables_set" id="nOa57M*o1[{IP34Q*n/n">
+                <field name="VAR" id="%vd|iz?qa4ZO/**;s7I5">yedengzhuangtai</field>
+                <value name="VALUE">
+                  <block type="math_number" id="^#@%.KhacS+svH}|k1@r">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_off_rgb_list" id="YC{{o|`BZ~=ydO?/4!K[">
+                    <value name="num">
+                      <shadow type="mpython_rgb_list" id="Ge5)m3@?UFGC9|)!I/Xf">
+                        <field name="rgb_list">-1</field>
+                      </shadow>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython_read_light" id="y1P(Xa.:R{1Z+Q40L8J-" x="588" y="538"></block>
+  <block type="mpython_read_sound" id="S?1PL~SQ!Em@wOp](XcP" x="612" y="588"></block>
+</xml>
