@@ -1,0 +1,290 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="controls_repeat_forever" id="MQf;UMENJSGb@`5%jHm{" x="-312" y="-562">
+    <statement name="DO">
+      <block type="mpython_display_fill" id="_fa](=tGQnv5a[c:qDk2">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="mpython_display_DispChar_5lines" id="dV{kx{HXYU%lRF`t6+6$">
+            <field name="TEXTMODE">1</field>
+            <field name="AUTORETURN">False</field>
+            <value name="DispChar_5lines">
+              <shadow type="mpython_4_lines" id="+JiR34y~_8LVX%:YD[mn">
+                <field name="mpython_4_lines">1</field>
+              </shadow>
+            </value>
+            <value name="message">
+              <shadow type="text" id=":5#dJ84N~j#^*d967([[">
+                <field name="TEXT">光线：</field>
+              </shadow>
+            </value>
+            <next>
+              <block type="mpython_display_DispChar" id="9bzwq;H%*i?e,=R)}(mi">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="x">
+                  <shadow type="math_number" id="*q+w]/qT2XS7IDwA@pp.">
+                    <field name="NUM">30</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="b-NdYx{0Y%qs$chC~yB:">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="uim`D9ftfvV*RwIE+Q.~">
+                    <field name="TEXT">Hello, world!</field>
+                  </shadow>
+                  <block type="text_join" id="~)Ay8}[jGgbC{?DMDaMD">
+                    <mutation items="1"></mutation>
+                    <value name="ADD0">
+                      <block type="math_convert" id=",/=;h,anJQY^$Y;Q7+S;">
+                        <field name="TYPE0">int</field>
+                        <value name="INPUT0">
+                          <block type="labplus_mapping" id="sxGrjZ.0AsI];l=i,3m#">
+                            <value name="inputNum">
+                              <shadow type="math_number" id="/$h,w/`AW.;5_6]=/BI@">
+                                <field name="NUM">10</field>
+                              </shadow>
+                              <block type="mpython_read_light" id="f$cmEK56ZeO_y#.RsQ5r"></block>
+                            </value>
+                            <value name="bMin">
+                              <shadow type="math_number" id="mii:5F5sJTJ0B`J;qG[J">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                            <value name="bMax">
+                              <shadow type="math_number" id="%1rWpM|-zWKBIOr@bRTb">
+                                <field name="NUM">4095</field>
+                              </shadow>
+                            </value>
+                            <value name="cMin">
+                              <shadow type="math_number" id="?7v=h)#?QSFb9)T[1pnt">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                            <value name="cMax">
+                              <shadow type="math_number" id="prS!rIJ*|[c`:(Mbyu_H">
+                                <field name="NUM">100</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="mpython_ProgressBar" id="~b|/FvoaUnI,7;i^cKG+">
+                    <value name="x">
+                      <shadow type="math_number" id="1ljm?:z7ZDH7AsXCbQdI">
+                        <field name="NUM">2</field>
+                      </shadow>
+                    </value>
+                    <value name="y">
+                      <shadow type="math_number" id="DNDE5}_oGia27,uO)5kh">
+                        <field name="NUM">20</field>
+                      </shadow>
+                    </value>
+                    <value name="width">
+                      <shadow type="math_number" id="gzpTUOFQ??5*D|iKPW0(">
+                        <field name="NUM">124</field>
+                      </shadow>
+                    </value>
+                    <value name="height">
+                      <shadow type="math_number" id="IL0pLDASUoo]wK!E+Zfk">
+                        <field name="NUM">8</field>
+                      </shadow>
+                    </value>
+                    <value name="progress">
+                      <shadow type="math_number" id="^?Zdb)he~3Nab=o#sjrC">
+                        <field name="NUM">20</field>
+                      </shadow>
+                      <block type="math_convert" id="h55zGJ:{;DJlH9%=a|%_">
+                        <field name="TYPE0">int</field>
+                        <value name="INPUT0">
+                          <block type="labplus_mapping" id="EANpWQ;|MEtQ|2=XX(s2">
+                            <value name="inputNum">
+                              <shadow type="math_number">
+                                <field name="NUM">10</field>
+                              </shadow>
+                              <block type="mpython_read_light" id="nQ9aJ|8j}r6{%gnU]Ia:"></block>
+                            </value>
+                            <value name="bMin">
+                              <shadow type="math_number" id="jQ6PU.kHjg$p-6C1G.@*">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                            <value name="bMax">
+                              <shadow type="math_number" id="+=36w=.!?{Iw8x=#PUqz">
+                                <field name="NUM">4095</field>
+                              </shadow>
+                            </value>
+                            <value name="cMin">
+                              <shadow type="math_number" id="P;xRwQ#Wm$YPt|*8)e]f">
+                                <field name="NUM">0</field>
+                              </shadow>
+                            </value>
+                            <value name="cMax">
+                              <shadow type="math_number" id="~oL2(IDp4]p?K8K!^i{D">
+                                <field name="NUM">100</field>
+                              </shadow>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="mpython_display_DispChar_5lines" id="BRtMTV(OBTq[H6^*ar;g">
+                        <field name="TEXTMODE">1</field>
+                        <field name="AUTORETURN">False</field>
+                        <value name="DispChar_5lines">
+                          <shadow type="mpython_4_lines" id="T8r|~cK/07$Ay-2U6TXe">
+                            <field name="mpython_4_lines">3</field>
+                          </shadow>
+                        </value>
+                        <value name="message">
+                          <shadow type="text" id="pZT}9*gOdv_ON{2:BY9!">
+                            <field name="TEXT">声音：</field>
+                          </shadow>
+                        </value>
+                        <next>
+                          <block type="mpython_display_DispChar" id="-OvydQOjQHSamFO~6%cU">
+                            <field name="TEXTMODE">1</field>
+                            <field name="AUTORETURN">False</field>
+                            <value name="x">
+                              <shadow type="math_number" id="?j:@$5Pu=w6)tMz%Ylt!">
+                                <field name="NUM">30</field>
+                              </shadow>
+                            </value>
+                            <value name="y">
+                              <shadow type="math_number" id="a#QJ2#KSY(QRa,=ZdtFz">
+                                <field name="NUM">32</field>
+                              </shadow>
+                            </value>
+                            <value name="message">
+                              <shadow type="text" id="x6HY,G,kjQ_{b7#[bi7(">
+                                <field name="TEXT">Hello, world!</field>
+                              </shadow>
+                              <block type="text_join" id="0`NN%lZ{s)H8y?29H-Fv">
+                                <mutation items="1"></mutation>
+                                <value name="ADD0">
+                                  <block type="math_convert" id="W50PG(,GYzaG42+[CqC;">
+                                    <field name="TYPE0">int</field>
+                                    <value name="INPUT0">
+                                      <block type="labplus_mapping" id="q)kgWK)5Y#N_Wu1js#GB">
+                                        <value name="inputNum">
+                                          <shadow type="math_number" id="x2RA.ocS=OVy:yMpm@qH">
+                                            <field name="NUM">10</field>
+                                          </shadow>
+                                          <block type="mpython_read_sound" id="1$dOKMD1!@D8+8TX/#IS"></block>
+                                        </value>
+                                        <value name="bMin">
+                                          <shadow type="math_number" id="wX`Uj$^,iP~zInUNJV!;">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="bMax">
+                                          <shadow type="math_number" id="$bdM?dnk6JhlH#I8FjQZ">
+                                            <field name="NUM">4095</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="cMin">
+                                          <shadow type="math_number" id="W@qmD)w..]~+OR}mX6sN">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="cMax">
+                                          <shadow type="math_number" id="t?z1hb]4a1o8LO4Z.-gp">
+                                            <field name="NUM">100</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="mpython_ProgressBar" id="O!{VBTYDFr?@T/=jEa+2">
+                                <value name="x">
+                                  <shadow type="math_number" id="hqA,{j0s08gykq_w|iP6">
+                                    <field name="NUM">2</field>
+                                  </shadow>
+                                </value>
+                                <value name="y">
+                                  <shadow type="math_number" id="@=-7[r@pE_S]wMG(7+f4">
+                                    <field name="NUM">48</field>
+                                  </shadow>
+                                </value>
+                                <value name="width">
+                                  <shadow type="math_number" id="Hb_%zKlMDD}ZYdQl8A{q">
+                                    <field name="NUM">124</field>
+                                  </shadow>
+                                </value>
+                                <value name="height">
+                                  <shadow type="math_number" id="0oy0ZRZB+?oyEro;1rFM">
+                                    <field name="NUM">8</field>
+                                  </shadow>
+                                </value>
+                                <value name="progress">
+                                  <shadow type="math_number" id="qzx/-Ab~dgVdA:T,jz*I">
+                                    <field name="NUM">20</field>
+                                  </shadow>
+                                  <block type="math_convert" id="u+0$yDEm[(%KLd{:~D{6">
+                                    <field name="TYPE0">int</field>
+                                    <value name="INPUT0">
+                                      <block type="labplus_mapping" id="wZ6wX@8zDWz4yZJx~$3s">
+                                        <value name="inputNum">
+                                          <shadow type="math_number">
+                                            <field name="NUM">10</field>
+                                          </shadow>
+                                          <block type="mpython_read_sound" id="isQZ2pLqZR8D}SoW9-#x"></block>
+                                        </value>
+                                        <value name="bMin">
+                                          <shadow type="math_number" id="Cy[RCyo8a0]nS|??d8Lm">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="bMax">
+                                          <shadow type="math_number" id="}|x5,|Hcf5+Yt7J]Nco.">
+                                            <field name="NUM">4095</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="cMin">
+                                          <shadow type="math_number" id="%0h;ErnskE1.VdkleqJ4">
+                                            <field name="NUM">0</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="cMax">
+                                          <shadow type="math_number" id=";x@p?}d;.(%ELhBC$iKC">
+                                            <field name="NUM">100</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="mpython_display_Show" id="E?/[GuDAA8Bb`|p^A(RH"></block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="math_convert" id="XtNt=-nk?*hF$A3HPtB6" x="132" y="-346">
+    <field name="TYPE0">int</field>
+  </block>
+</xml>
