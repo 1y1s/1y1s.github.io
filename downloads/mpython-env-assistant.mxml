@@ -1,0 +1,592 @@
+<!--mPythonType:0-->
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="4!bZm__u]WWoo(;v@HF|">xsms</variable>
+  </variables>
+  <block type="mpython_main" id="raI3=br-FtQ^@[cl@[ZC" x="238" y="-1137">
+    <next>
+      <block type="mpython_display_fill" id="@27(FPs,,T#(,iN)Br.~">
+        <field name="display_fill">fill(0)</field>
+        <next>
+          <block type="controls_repeat_forever" id="@-_OSyPWf~:xS04*^?]O">
+            <statement name="DO">
+              <block type="mpython_display_DispChar_5lines" id="To6]kFwMk~vvhWtgI8e8">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="DispChar_5lines">
+                  <shadow type="mpython_4_lines" id="bA$w6Ig)6O9@Gd+V-NqL">
+                    <field name="mpython_4_lines">2</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="x:mP2!)j5Zp5My.N1=c`">
+                    <field name="TEXT">选择模式：</field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="mpython_display_DispChar_5lines" id="1PB5r0CCY*y7O=61|cV@">
+                    <field name="TEXTMODE">1</field>
+                    <field name="AUTORETURN">False</field>
+                    <value name="DispChar_5lines">
+                      <shadow type="mpython_4_lines" id="j]/@8DrFR.k4W7m9r|fB">
+                        <field name="mpython_4_lines">3</field>
+                      </shadow>
+                    </value>
+                    <value name="message">
+                      <shadow type="text" id="TB`A=Wn8T5q2kCq-L7VC">
+                        <field name="TEXT">请按下A/B键</field>
+                      </shadow>
+                    </value>
+                    <next>
+                      <block type="mpython_display_Show" id="@nHhS5WYhuW%GxGr5ue9">
+                        <next>
+                          <block type="controls_if" id="|M4GIjF=Y}yK-wh+(0v6">
+                            <value name="IF0">
+                              <block type="mpython_button_pressed" id="`0Ue]+Q-L,,_!0%`(`s4">
+                                <field name="BUTTON">a</field>
+                                <field name="category">is_pressed</field>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="controls_if" id="DDsxTigIaKxB_Tj@+pmd">
+                                <mutation else="1"></mutation>
+                                <value name="IF0">
+                                  <block type="logic_compare" id="?j+9W456u~WvKj#B+)nK">
+                                    <field name="OP">LT</field>
+                                    <value name="A">
+                                      <block type="mpython_read_light" id="mPQ#Z$F$I;nKqJ48AIFt"></block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="mi6iwGt[Fc`.|7U-;^=-">
+                                        <field name="NUM">200</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="mpython_set_rgb_list_color" id="p6Pkc[xt@3|Wq38cX#k-">
+                                    <field name="COLOUR">#ffff99</field>
+                                    <value name="num">
+                                      <shadow type="mpython_rgb_list" id="?BE}8B=:.l{NoUQy{NJ8">
+                                        <field name="rgb_list">-1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <statement name="ELSE">
+                                  <block type="mpython_set_rgb_list_color" id=",5p`!zYtbQzip,OViREj">
+                                    <field name="COLOUR">#000000</field>
+                                    <value name="num">
+                                      <shadow type="mpython_rgb_list" id="{51YPuEPBa=WW$wA6JhG">
+                                        <field name="rgb_list">-1</field>
+                                      </shadow>
+                                    </value>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="mpython_display_DispChar" id="w*c2%*iD-g)xjp//{;Z~">
+                                    <field name="TEXTMODE">1</field>
+                                    <field name="AUTORETURN">False</field>
+                                    <value name="x">
+                                      <shadow type="math_number" id="j@.?o8YF=XHQ~rj7BB,{">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="y">
+                                      <shadow type="math_number" id="qn:-^riBH3#0,y~9QdMQ">
+                                        <field name="NUM">0</field>
+                                      </shadow>
+                                    </value>
+                                    <value name="message">
+                                      <shadow type="text" id="B6B;]}bJ5:W^C{ZICd8^">
+                                        <field name="TEXT">声音：</field>
+                                      </shadow>
+                                    </value>
+                                    <next>
+                                      <block type="mpython_display_DispChar_5lines" id="LKYg=df1M@/EpJLi-KEO">
+                                        <field name="TEXTMODE">1</field>
+                                        <field name="AUTORETURN">False</field>
+                                        <value name="DispChar_5lines">
+                                          <shadow type="mpython_4_lines" id=".=/|@~A*,8cIotT~(ufq">
+                                            <field name="mpython_4_lines">2</field>
+                                          </shadow>
+                                        </value>
+                                        <value name="message">
+                                          <shadow type="text" id="FzXxCg`+ef5@d^~xHdCG">
+                                            <field name="TEXT">Hello, world!</field>
+                                          </shadow>
+                                          <block type="text_append_text" id="X5,oCQU*2r:I3lE]Mz=p">
+                                            <value name="text_abc">
+                                              <shadow type="text" id="Q.F5NAvUyJ7bJDUB_=X;">
+                                                <field name="TEXT">数值：</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="append_text">
+                                              <shadow type="text" id="L[-J-L}rLWL)J+)LRGKp">
+                                                <field name="TEXT">def</field>
+                                              </shadow>
+                                              <block type="mpython_read_sound" id="/E:_Voau5+f@R/;5z?6K"></block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="mpython_ProgressBar" id="rFg,:E^7nqN7$F8RzaXl">
+                                            <value name="x">
+                                              <shadow type="math_number" id="hi(lW(8..MOeuR*s[c%C">
+                                                <field name="NUM">0</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="y">
+                                              <shadow type="math_number" id="@o[;b]`kVN:Vfaa.nY7$">
+                                                <field name="NUM">32</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="width">
+                                              <shadow type="math_number" id="Sl#2|uQ,]8QlP,A(RfuI">
+                                                <field name="NUM">124</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="height">
+                                              <shadow type="math_number" id="=++V^`s*7[{F,a|:qsr;">
+                                                <field name="NUM">8</field>
+                                              </shadow>
+                                            </value>
+                                            <value name="progress">
+                                              <shadow type="math_number" id="pwhIK#Ea6xR@IUOo[sj1">
+                                                <field name="NUM">100</field>
+                                              </shadow>
+                                              <block type="math_convert" id="#EBPo:1N~Bk:5L;:l|{B">
+                                                <field name="TYPE0">int</field>
+                                                <value name="INPUT0">
+                                                  <block type="labplus_mapping" id="~)iU0Bfl9{%O:l#R~y$!">
+                                                    <value name="inputNum">
+                                                      <shadow type="math_number" id="FRWa*ml(I}r=OMt=5RA#">
+                                                        <field name="NUM">10</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="bMin">
+                                                      <shadow type="math_number" id="pm:xxuX[%JL.);kmZswJ">
+                                                        <field name="NUM">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="bMax">
+                                                      <shadow type="math_number" id="fF%b^bq/@@WZankk2GFN">
+                                                        <field name="NUM">100</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="cMin">
+                                                      <shadow type="math_number" id="]3EF~7bM}BoePGWxx)A4">
+                                                        <field name="NUM">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                    <value name="cMax">
+                                                      <shadow type="math_number" id="@VQ#|vos,S,([A|=zYUe">
+                                                        <field name="NUM">200</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="controls_if" id="f[ehz4rXe7Mb-V%1vetc">
+                                <value name="IF0">
+                                  <block type="mpython_button_pressed" id="|=02P,r,T(YR}?9;k1k!">
+                                    <field name="BUTTON">b</field>
+                                    <field name="category">is_pressed</field>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="controls_if" id="T({08yTc#J)L;Iv,,cRj">
+                                    <value name="IF0">
+                                      <block type="mpython_is_tilted" id="LVHX)jc{yqG=,Ys$ggZ9">
+                                        <field name="direction">forward</field>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="mpython_set_rgb_list_color" id="g1@dNwilgfF+d7![3xEx">
+                                        <field name="COLOUR">#ff0000</field>
+                                        <value name="num">
+                                          <shadow type="mpython_rgb_list" id="PXpO`jp(1$f*~a%3?+[]">
+                                            <field name="rgb_list">0</field>
+                                          </shadow>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="controls_if" id="LupROHO`hzqr)il;$hbM">
+                                        <value name="IF0">
+                                          <block type="mpython_is_tilted" id="H(MJ%43K[aY56i($cPv{">
+                                            <field name="direction">back</field>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="mpython_set_rgb_list_color" id="{]L^sP4-Q_.Q/l`v5!R,">
+                                            <field name="COLOUR">#99ff99</field>
+                                            <value name="num">
+                                              <shadow type="mpython_rgb_list" id="}J5QwA;1_Y8ufG[~{J+m">
+                                                <field name="rgb_list">0</field>
+                                              </shadow>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="controls_if" id="$61?n[?AF@6l!,@hdG@_">
+                                            <value name="IF0">
+                                              <block type="mpython_is_tilted" id="B$(sIXaE2~u!Y+:^RDbu">
+                                                <field name="direction">left</field>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="mpython_set_rgb_list_color" id="%H@[Q6u$a$K[Qv%7foON">
+                                                <field name="COLOUR">#ffff99</field>
+                                                <value name="num">
+                                                  <shadow type="mpython_rgb_list" id="Hjo-|YVCqC1^mS^JJSe`">
+                                                    <field name="rgb_list">0</field>
+                                                  </shadow>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                            <next>
+                                              <block type="controls_if" id="H+EdHj,!FPPQd3n/8D=z">
+                                                <value name="IF0">
+                                                  <block type="mpython_is_tilted" id="}T~K28z#8pk!jlOO[dD$">
+                                                    <field name="direction">right</field>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="mpython_set_rgb_list_color" id="6@v_!LF]ro[EO#CkQ(%z">
+                                                    <field name="COLOUR">#3333ff</field>
+                                                    <value name="num">
+                                                      <shadow type="mpython_rgb_list" id="fb39};$W~([B~y]y-l[/">
+                                                        <field name="rgb_list">0</field>
+                                                      </shadow>
+                                                    </value>
+                                                  </block>
+                                                </statement>
+                                                <next>
+                                                  <block type="controls_if" id="Kw31:1I#dp#4m1`+i(zT">
+                                                    <value name="IF0">
+                                                      <block type="logic_compare" id="mY1qwTj)6y9z9q_|o`/S">
+                                                        <field name="OP">LT</field>
+                                                        <value name="A">
+                                                          <block type="mpython_magnetic_get_field_strength" id="6_T*c(/,Jr{v3O9]vx@0"></block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="math_number" id="ISGpaLET!uB]h)zjzLRU">
+                                                            <field name="NUM">8</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="controls_repeat_ext" id="-wJ:Rupf;@gR28$h^c*9">
+                                                        <value name="TIMES">
+                                                          <shadow type="math_number" id="m5nXHx6ltH%x|oJo{?`3">
+                                                            <field name="NUM">10</field>
+                                                          </shadow>
+                                                        </value>
+                                                        <statement name="DO">
+                                                          <block type="mpython_set_rgb_list_color" id="OUI/X}|~.?]:nt#%fw25">
+                                                            <field name="COLOUR">#ffcccc</field>
+                                                            <value name="num">
+                                                              <shadow type="mpython_rgb_list" id="Ek#+HIaF/w-cR6],uX2.">
+                                                                <field name="rgb_list">-1</field>
+                                                              </shadow>
+                                                            </value>
+                                                            <next>
+                                                              <block type="mpython_sleep_ms" id="PYF;M%+.(#F!Wrq53,kI">
+                                                                <field name="ms_us">ms</field>
+                                                                <value name="duration">
+                                                                  <shadow type="math_number" id="tcRoEH9THEVEz^@|J4.V">
+                                                                    <field name="NUM">100</field>
+                                                                  </shadow>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="mpython_set_rgb_list_color" id="2b^)O^K2^fqIb+;Kwv=4">
+                                                                    <field name="COLOUR">#000000</field>
+                                                                    <value name="num">
+                                                                      <shadow type="mpython_rgb_list" id="v$LyuV8mC09ZC2]`@BKz">
+                                                                        <field name="rgb_list">-1</field>
+                                                                      </shadow>
+                                                                    </value>
+                                                                    <next>
+                                                                      <block type="mpython_sleep_ms" id=")BzDxoZg:33`AoFg_R;#">
+                                                                        <field name="ms_us">ms</field>
+                                                                        <value name="duration">
+                                                                          <shadow type="math_number" id="`=^?olsO[*]gc+qQASg|">
+                                                                            <field name="NUM">100</field>
+                                                                          </shadow>
+                                                                        </value>
+                                                                        <next>
+                                                                          <block type="mpython_music_play" id="]?Gwz)#pjx.|P=cz+4|o">
+                                                                            <field name="melody">DADADADUM</field>
+                                                                            <value name="pin">
+                                                                              <shadow type="mpython_music_pin_p6" id="upUR3+a|C7lFM8^0Ewes">
+                                                                                <field name="music_pin">6</field>
+                                                                              </shadow>
+                                                                            </value>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </statement>
+                                                      </block>
+                                                    </statement>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="IFH$ATK.`bJa+1/N3?G0" x="638" y="-1138">
+    <field name="BUTTON">p</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="microbit_music_pitch" id="(qa}ZRM.P1Ogg8xTa0UN">
+        <value name="pitch">
+          <shadow type="mpython_music_tone" id="yAF9].{FSl=pEImmvP9w">
+            <field name="music_tone">131</field>
+          </shadow>
+        </value>
+        <value name="duration">
+          <shadow type="math_number" id="h)EfmhL[|MWThGrai4NA">
+            <field name="NUM">500</field>
+          </shadow>
+        </value>
+        <value name="pin">
+          <shadow type="mpython_music_pin_p6" id="il1GL!#;WTyOm$:0MrTe">
+            <field name="music_pin">6</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="qH`s20!;0^O57U.+uzj:" x="637" y="-938">
+    <field name="BUTTON">t</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="microbit_music_pitch" id="=EY=uHD(+D/6nDWAO/-i">
+        <value name="pitch">
+          <shadow type="mpython_music_tone" id="Q-_f#pKliTASrN;EHRmR">
+            <field name="music_tone">165</field>
+          </shadow>
+        </value>
+        <value name="duration">
+          <shadow type="math_number" id="]VbTO9oGo#a*gk6]X=am">
+            <field name="NUM">500</field>
+          </shadow>
+        </value>
+        <value name="pin">
+          <shadow type="mpython_music_pin_p6" id="p8]1/HHSi_jVv@Cpu/D9">
+            <field name="music_pin">6</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="v^Pevdh8^XtsX0rL%9m:" x="638" y="-837">
+    <field name="BUTTON">o</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="microbit_music_pitch" id="Aj+/PDvZ:2fu!q!^/%cH">
+        <value name="pitch">
+          <shadow type="mpython_music_tone" id="Ez|r.)L$cvHF-|vch2RR">
+            <field name="music_tone">196</field>
+          </shadow>
+        </value>
+        <value name="duration">
+          <shadow type="math_number" id="@UZ!qcR[BaY7^wIZ(Dzm">
+            <field name="NUM">500</field>
+          </shadow>
+        </value>
+        <value name="pin">
+          <shadow type="mpython_music_pin_p6" id="|A4B$-~C=^W`3B4H{z$G">
+            <field name="music_pin">6</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="oZ%UN%9PCqr)wdw4y~}*" x="687" y="-512">
+    <field name="BUTTON">y</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="microbit_music_pitch" id="V+#JYtP.JT|VB6wf4GUc">
+        <value name="pitch">
+          <shadow type="mpython_music_tone" id="r[U?X3EWtmnZhWM/Ieuu">
+            <field name="music_tone">147</field>
+          </shadow>
+        </value>
+        <value name="duration">
+          <shadow type="math_number" id="L20sL8`3M?yKqX3@Q)Ss">
+            <field name="NUM">500</field>
+          </shadow>
+        </value>
+        <value name="pin">
+          <shadow type="mpython_music_pin_p6" id="M#QHu0%o+sfOISWP[Ay2">
+            <field name="music_pin">6</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="ZzcZ,PyzU(%b4^.AZqCT" x="687" y="-413">
+    <field name="BUTTON">h</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="microbit_music_pitch" id="/deBF(I#c(`_;|$[b78m">
+        <value name="pitch">
+          <shadow type="mpython_music_tone" id="xUwn:?%CX9~t;H8|+`h#">
+            <field name="music_tone">175</field>
+          </shadow>
+        </value>
+        <value name="duration">
+          <shadow type="math_number" id="+@([GjbcZ(=AI(}j0ti/">
+            <field name="NUM">500</field>
+          </shadow>
+        </value>
+        <value name="pin">
+          <shadow type="mpython_music_pin_p6" id="6UQaUJ)]1optzFTHI2l*">
+            <field name="music_pin">6</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_touchpad_event" id="X5Jy]_?7kbWXi)CA.XTw" x="688" y="-313">
+    <field name="BUTTON">n</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="microbit_music_pitch" id="[CL58-1(*~betaHX:vTr">
+        <value name="pitch">
+          <shadow type="mpython_music_tone" id="_/GLGNJ$h*`}9jF$wsYw">
+            <field name="music_tone">220</field>
+          </shadow>
+        </value>
+        <value name="duration">
+          <shadow type="math_number" id="y5(V4_!,3Icmfw^/=$%R">
+            <field name="NUM">500</field>
+          </shadow>
+        </value>
+        <value name="pin">
+          <shadow type="mpython_music_pin_p6" id="tzb-P-yI04f=ag%S+lL0">
+            <field name="music_pin">6</field>
+          </shadow>
+        </value>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="l+@LNSelrzVUfAENAqDe" x="688" y="-213">
+    <field name="BUTTON">a</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="variables_set" id="?=UutD?/ZWx)zhBC%$sE">
+        <field name="VAR" id="4!bZm__u]WWoo(;v@HF|">xsms</field>
+        <value name="VALUE">
+          <block type="math_number" id="Q}~S?=q7q~Xw7[Rr1]$C">
+            <field name="NUM">1</field>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="P1LpY[j6qa,X7*@Y3/)s">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar" id="O66r}vpI]+@Hw2JOgfeo">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="x">
+                  <shadow type="math_number" id="[6]Zh[0@f7Y3AR%q?jY/">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="p!2jO.J]a]ov6pA6{Tdz">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="b7LHC(Y^`BLxEi{:nh*r">
+                    <field name="TEXT">模式：光线/声音</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+  <block type="mpython3_button_event" id="7`#e,(ls`al3UA).+_zK" x="688" y="-37">
+    <field name="BUTTON">b</field>
+    <field name="ACTION">pressed</field>
+    <next>
+      <block type="variables_set" id="BJ0Mz;Pj1L?R%fK7q(fl">
+        <field name="VAR" id="4!bZm__u]WWoo(;v@HF|">xsms</field>
+        <value name="VALUE">
+          <block type="math_number" id="B6lAj9F/[H8A`!wQb|Gn">
+            <field name="NUM">2</field>
+          </block>
+        </value>
+        <next>
+          <block type="mpython_display_fill" id="Opq.60b4yQZ(!]%Ik3JO">
+            <field name="display_fill">fill(0)</field>
+            <next>
+              <block type="mpython_display_DispChar" id="2@_9sQ1)/Qeq7a1p.vSE">
+                <field name="TEXTMODE">1</field>
+                <field name="AUTORETURN">False</field>
+                <value name="x">
+                  <shadow type="math_number" id="L!FMhWw]?3_*Sp~WH98u">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="y">
+                  <shadow type="math_number" id="6ooz@e[IV]~Vvik*`JTo">
+                    <field name="NUM">0</field>
+                  </shadow>
+                </value>
+                <value name="message">
+                  <shadow type="text" id="dz#J-]%j9/!$mGONwKq8">
+                    <field name="TEXT">模式：磁场/加速度</field>
+                  </shadow>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </next>
+  </block>
+</xml>
